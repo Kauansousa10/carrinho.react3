@@ -1,0 +1,183 @@
+.mova {
+  min-height: 100vh;
+  background: #f3f6f4;
+  color: #24352d;
+  font-family: Arial, sans-serif;
+}
+
+.cabecalho {
+  background: #214d3a;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.cabecalho h1 {
+  margin: 0;
+  font-size: 36px;
+  letter-spacing: 4px;
+}
+
+.cabecalho p {
+  color: #dce9df;
+  margin-top: 10px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.painel {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.painel h2 {
+  margin-top: 0;
+}
+
+.subtitulo {
+  color: #718078;
+}
+
+.progresso {
+  margin: 25px 0;
+}
+
+.progresso-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.barra {
+  background: #e5ece7;
+  height: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.barra-preenchida {
+  background: #438568;
+  height: 100%;
+  transition: width 0.3s;
+}
+
+.adicionar {
+  display: flex;
+  gap: 10px;
+}
+
+.adicionar input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #d5dfd8;
+  border-radius: 8px;
+  outline: none;
+}
+
+.adicionar input:focus {
+  border-color: #438568;
+}
+
+.adicionar button {
+  background: #438568;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.adicionar button:hover {
+  background: #326c53;
+}
+
+.erro {
+  color: #c0392b;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.lista {
+  margin-top: 25px;
+}
+
+.tarefa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf1ee;
+}
+
+.tarefa-nome {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  word-break: break-word;
+}
+
+.tarefa-nome input {
+  accent-color: #438568;
+  width: 18px;
+  height: 18px;
+}
+
+.concluida {
+  text-decoration: line-through;
+  color: #89958d;
+}
+
+.remover {
+  background: #f5e7e5;
+  color: #a34b43;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.remover:hover {
+  background: #edd4d1;
+}
+
+.vazio {
+  text-align: center;
+  padding: 20px;
+  color: #89958d;
+}
+
+.resumo {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  color: #438568;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .painel {
+    padding: 20px;
+  }
+
+  .adicionar {
+    flex-direction: column;
+  }
+
+  .adicionar button {
+    width: 100%;
+  }
+}
